@@ -1,0 +1,24 @@
+```python
+import random
+
+for i in range(10):
+    num = random.randint(1, 100)
+    if num % 2 == 0:
+        print(f"{num} là số chẵn")
+    else:
+        print(f"{num} là số lẻ")
+
+sum = 0
+for i in range(1, 11):
+    sum += i
+
+print(f"Tổng của 10 số đầu tiên là: {sum}")
+
+my_list = [1, 2, 3, 4, 5]
+random.shuffle(my_list)
+print("List sau khi trộn ngẫu nhiên:", my_list)
+
+square_dict = {i: i*i for i in range(1, 6)}
+print("Bình phương của các số từ 1 đến 5:", square_dict)
+
+```
